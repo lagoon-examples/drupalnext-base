@@ -26,7 +26,7 @@
         "drupal/lagoon_logs": "3.0.1",
         "drupal/mysql57": "1.0.0",
         "drush/drush": "13.8.0",
-        "mglaman/composer-drupal-lenient": "2.0.0"
+        "mglaman/composer-drupal-lenient": "2.0.1"
     },
     "conflict": {
         "drupal/drupal": "*"
